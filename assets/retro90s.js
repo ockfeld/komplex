@@ -3,9 +3,10 @@
    ========================================================================== */
 (function () {
   var TILE_POOL = [
-    { file: "assets/tile_bg.gif", bg: "#000c24", label: "Deep Night CRT" },
-    { file: "assets/tile_dither.gif", bg: "#081020", label: "8-Bit Dithered Matrix" },
-    { file: "assets/tile_nscripter.gif", bg: "#141e22", label: "NScripter Scanlines" }
+    { file: "assets/tile_bg.gif", bg: "#000c24", label: "Deep Night CRT", size: "auto" },
+    { file: "assets/tile_dither.gif", bg: "#081020", label: "8-Bit Dithered Matrix", size: "auto" },
+    { file: "assets/tile_nscripter.gif", bg: "#141e22", label: "NScripter Scanlines", size: "auto" },
+    { file: "assets/tile_nibble.png", bg: "#181a1c", label: "CP866 Nibble Chart", size: "192px 192px" }
   ];
 
   function applyRandomTile(excludeFile) {
@@ -19,6 +20,9 @@
     document.body.style.backgroundColor = choice.bg;
     document.body.style.backgroundImage = 'url("' + choice.file + '")';
     document.body.style.backgroundRepeat = "repeat";
+    document.body.style.backgroundPosition = "top left";
+    document.body.style.backgroundSize = choice.size || "auto";
+    document.body.style.backgroundAttachment = "scroll";
     document.body.setAttribute("data-active-tile", choice.file);
     return choice;
   }
