@@ -16,10 +16,19 @@ body {
   background-color: #000c24;
   background-image: url("tile_bg.gif");
   background-repeat: repeat;
+  background-position: top left;
+  background-attachment: scroll;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: pixelated;
   color: #e8f0ff;
   font-family: "MS Gothic", "Courier New", Courier, monospace;
   font-size: 14.5px;
   line-height: 1.65;
+}
+
+body[data-active-tile="assets/tile_nibble.png"] {
+  background-color: #181a1c;
+  background-size: 192px 192px;
 }
 
 /* Classic 90s Top Marquee Banner */
