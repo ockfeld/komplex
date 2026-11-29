@@ -17,7 +17,7 @@ body {
   background-image: url("tile_bg.gif");
   background-repeat: repeat;
   color: #e8f0ff;
-  font-family: "Verdana", "Geneva", "Tahoma", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 14.5px;
   line-height: 1.65;
 }
@@ -33,7 +33,7 @@ body {
   border-right: 2px solid #404040;
   border-bottom: 2px solid #404040;
   padding: 4px 8px;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 13px;
   font-weight: bold;
   letter-spacing: 0.05em;
@@ -63,7 +63,7 @@ body {
 
 .site-header-inner h1 {
   margin: 0 0 6px 0;
-  font-family: "Times New Roman", Times, serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 28px;
   letter-spacing: 0.03em;
   text-shadow: 2px 2px 0px #000000;
@@ -71,7 +71,7 @@ body {
 }
 
 .site-header-inner .subtitle {
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 13px;
   color: #00ffcc;
   margin: 0 0 10px 0;
@@ -113,7 +113,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-family: "Tahoma", "Verdana", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 12px;
   font-weight: bold;
 }
@@ -185,7 +185,7 @@ aside.sidebar-column {
 .directory-list a {
   color: #00ffcc;
   text-decoration: underline;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 12.5px;
   display: block;
 }
@@ -208,7 +208,7 @@ aside.sidebar-column {
   border: 2px inset #808080;
   padding: 10px;
   text-align: center;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
 }
 
 .lcd-digits {
@@ -271,7 +271,7 @@ aside.sidebar-column {
 }
 
 .win95-body h1 {
-  font-family: "Times New Roman", Times, serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 23px;
   color: #ffff00;
   border-bottom: 2px groove #4477aa;
@@ -281,7 +281,7 @@ aside.sidebar-column {
 }
 
 .win95-body h2 {
-  font-family: "Verdana", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 16.5px;
   color: #00ffcc;
   background-color: #102240;
@@ -291,7 +291,7 @@ aside.sidebar-column {
 }
 
 .win95-body h3 {
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 15px;
   color: #ff99cc;
   margin: 16px 0 6px 0;
@@ -304,7 +304,7 @@ aside.sidebar-column {
 
 /* Date line under H1 */
 .win95-body h1 + p > em:only-child {
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   color: #8ab4f8;
   font-size: 12.5px;
   display: block;
@@ -313,7 +313,7 @@ aside.sidebar-column {
 
 /* Posted by ockfeld footer */
 .win95-body p:last-child > em:only-child {
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   color: #00ff66;
   font-size: 12.5px;
   display: block;
@@ -338,7 +338,7 @@ aside.sidebar-column {
 }
 
 code {
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   background-color: #000000;
   color: #00ff66;
   border: 1px solid #2e4d7a;
@@ -353,7 +353,7 @@ pre {
   padding: 12px 14px;
   overflow-x: auto;
   margin: 16px 0;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 13px;
   line-height: 1.4;
 }
@@ -380,7 +380,7 @@ table {
 th {
   background-color: #000080;
   color: #ffff00;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   text-align: left;
   padding: 8px 10px;
   border: 1px inset #ffffff;
@@ -407,7 +407,7 @@ strong {
   border: 3px outset #ffffff;
   padding: 10px 14px;
   text-align: center;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
   font-size: 12.5px;
 }
 
