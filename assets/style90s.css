@@ -96,7 +96,8 @@ body[data-active-tile="assets/tile_nibble.png"] {
   letter-spacing: 0.03em;
   text-shadow: 2px 2px 0px #000000;
   color: #ffff00;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 .site-header-inner .subtitle {
@@ -235,7 +236,8 @@ aside.sidebar-column {
   font-family: "MS Gothic", monospace;
   font-size: 12.5px;
   display: block;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 .directory-list a:hover {
@@ -312,7 +314,8 @@ aside.sidebar-column {
   color: #e6eefc;
   border: 2px inset #808080;
   padding: 20px 24px;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 .win95-body > *:first-child {
@@ -397,7 +400,8 @@ code {
   border: 1px solid #2e4d7a;
   padding: 1px 5px;
   font-size: 13.5px;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 pre {
@@ -420,6 +424,7 @@ pre code {
   padding: 0;
   color: inherit;
   overflow-wrap: normal;
+  word-wrap: normal;
 }
 
 /* Classic 90s Beveled Data Tables */
@@ -434,6 +439,7 @@ table {
   font-size: 13.5px;
   line-height: 1.5;
   overflow-wrap: normal;
+  word-wrap: normal;
   word-break: normal;
 }
 
@@ -445,6 +451,7 @@ th {
   padding: 8px 10px;
   border: 1px inset #ffffff;
   overflow-wrap: normal;
+  word-wrap: normal;
   word-break: normal;
 }
 
@@ -455,6 +462,7 @@ td {
   border: 1px inset #606060;
   vertical-align: top;
   overflow-wrap: normal;
+  word-wrap: normal;
   word-break: normal;
 }
 
@@ -475,7 +483,8 @@ strong {
   text-align: center;
   font-family: "MS Gothic", monospace;
   font-size: 12.5px;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 .site-footer a {
@@ -654,20 +663,23 @@ strong {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     overflow-wrap: normal;
+    word-wrap: normal;
     word-break: normal;
     font-size: 12px;
   }
 
   th,
   td {
-    min-width: 145px;
+    min-width: 180px;
+    white-space: normal;
     overflow-wrap: normal;
+    word-wrap: normal;
     word-break: normal;
   }
 
   th:first-child,
   td:first-child {
-    min-width: 120px;
+    min-width: 140px;
   }
 
   .site-footer {
