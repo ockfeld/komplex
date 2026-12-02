@@ -43,7 +43,7 @@ body {
   image-rendering: -webkit-optimize-contrast;
   image-rendering: pixelated;
   color: #e8f0ff;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-weight: normal;
   font-style: normal;
   font-synthesis: none;
@@ -69,7 +69,7 @@ body[data-active-tile="assets/tile_nibble.png"] {
   border-right: 2px solid #404040;
   border-bottom: 2px solid #404040;
   padding: 4px 8px;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 13px;
   font-weight: normal;
@@ -113,7 +113,7 @@ body[data-active-tile="assets/tile_nibble.png"] {
 }
 
 .site-header-inner .subtitle {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 13px;
   color: #00ffcc;
@@ -168,7 +168,7 @@ body[data-active-tile="assets/tile_nibble.png"] {
   justify-content: space-between;
   align-items: center;
   gap: 6px;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 12px;
   font-weight: normal;
@@ -247,7 +247,7 @@ aside.sidebar-column {
 .directory-list a {
   color: #00ffcc;
   text-decoration: underline;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 12.5px;
   display: block;
@@ -273,7 +273,7 @@ aside.sidebar-column {
   border: 2px inset #808080;
   padding: 10px;
   text-align: center;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
 }
 
@@ -343,7 +343,7 @@ aside.sidebar-column {
 }
 
 .win95-body h1 {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
   font-size: 23px;
@@ -355,7 +355,7 @@ aside.sidebar-column {
 }
 
 .win95-body h2 {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
   font-size: 16.5px;
@@ -367,7 +367,7 @@ aside.sidebar-column {
 }
 
 .win95-body h3 {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
   font-size: 15px;
@@ -382,7 +382,7 @@ aside.sidebar-column {
 
 /* Date line under H1 */
 .win95-body h1 + p > em:only-child {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-style: normal;
   color: #8ab4f8;
@@ -393,7 +393,7 @@ aside.sidebar-column {
 
 /* Posted by ockfeld footer */
 .win95-body p:last-child > em:only-child {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-style: normal;
   color: #00ff66;
@@ -420,7 +420,7 @@ aside.sidebar-column {
 }
 
 code {
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   background-color: #000000;
   color: #00ff66;
@@ -440,7 +440,7 @@ pre {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   margin: 16px 0;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 13px;
   line-height: 1.4;
@@ -474,7 +474,7 @@ table {
 th {
   background-color: #000080;
   color: #ffff00;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
   text-align: left;
@@ -512,7 +512,7 @@ strong {
   border: 3px outset #ffffff;
   padding: 10px 14px;
   text-align: center;
-  font-family: "OckfeldMSGothic", sans-serif;
+  font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-size: 12.5px;
   overflow-wrap: break-word;
