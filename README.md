@@ -30,4 +30,4 @@ All future and additional entries in this series will be published under the [`k
 - [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
 - [The Ockfeld Method](https://ockfeld.blogspot.com/)
 - [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
-- [The Ockfeld Report](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+- [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
