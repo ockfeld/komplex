@@ -433,6 +433,8 @@ table {
   margin: 18px 0;
   font-size: 13.5px;
   line-height: 1.5;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 th {
@@ -442,6 +444,8 @@ th {
   text-align: left;
   padding: 8px 10px;
   border: 1px inset #ffffff;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 td {
@@ -450,6 +454,8 @@ td {
   padding: 8px 10px;
   border: 1px inset #606060;
   vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 strong {
@@ -644,9 +650,24 @@ strong {
   table {
     display: block;
     width: 100%;
+    max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    overflow-wrap: normal;
+    word-break: normal;
     font-size: 12px;
+  }
+
+  th,
+  td {
+    min-width: 145px;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  th:first-child,
+  td:first-child {
+    min-width: 120px;
   }
 
   .site-footer {
