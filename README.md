@@ -11,7 +11,7 @@ All future and additional entries in this series will be published under the [`k
 ## Overview
 
 - **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-- **Archive & Continuation:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
+- **PRIVATE COLLECTION:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
 - **Typography:** Self-hosted `MS-Gothic.woff2` (`assets/MS-Gothic.woff2`) with preloading and `font-display: block` for consistent 1996–1999 web archive rendering across platforms.
 
 ## Project Structure
