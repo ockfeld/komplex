@@ -567,12 +567,23 @@ strong {
    ========================================================================== */
 @media (max-width: 840px) {
   .portal-container {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
+    display: block;
+    width: 100%;
+    max-width: 100%;
   }
 
-  aside.sidebar-column {
+  aside.sidebar-column,
+  main.main-column {
+    display: block;
+    width: 100%;
+    max-width: 100%;
     position: static;
+  }
+
+  .win95-window {
+    display: block;
+    width: 100%;
+    max-width: 100%;
   }
 
   .win95-body {
@@ -662,6 +673,7 @@ strong {
     max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
     overflow-wrap: normal;
     word-wrap: normal;
     word-break: normal;
@@ -670,16 +682,10 @@ strong {
 
   th,
   td {
-    min-width: 180px;
-    white-space: normal;
+    white-space: nowrap;
     overflow-wrap: normal;
     word-wrap: normal;
     word-break: normal;
-  }
-
-  th:first-child,
-  td:first-child {
-    min-width: 140px;
   }
 
   .site-footer {
