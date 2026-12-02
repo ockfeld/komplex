@@ -10,8 +10,8 @@ All future and additional entries in this series will be published under the [`k
 
 ## Overview
 
-- **Live Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-- **Archive & Continuation:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
+- **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
+- **PRIVATE COLLECTION:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
 - **Typography:** Self-hosted `MS-Gothic.woff2` (`assets/MS-Gothic.woff2`) with preloading and `font-display: block` for consistent 1996–1999 web archive rendering across platforms.
 
 ## Project Structure
@@ -27,6 +27,7 @@ All future and additional entries in this series will be published under the [`k
 
 ## Related Links
 
+- [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
 - [The Ockfeld Method](https://ockfeld.blogspot.com/)
 - [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
-- [The Ockfeld Report](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+- [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
