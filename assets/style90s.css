@@ -42,7 +42,7 @@ body[data-active-tile="assets/tile_nibble.png"] {
   border-right: 2px solid #404040;
   border-bottom: 2px solid #404040;
   padding: 4px 8px;
-  font-family: "MS Gothic", "Courier New", Courier, monospace;
+  font-family: "MS Gothic", monospace;
   font-size: 13px;
   font-weight: bold;
   letter-spacing: 0.05em;
