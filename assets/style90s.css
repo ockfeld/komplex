@@ -565,6 +565,24 @@ strong {
 /* ==========================================================================
    TABLET & MOBILE LAYOUT BREAKPOINTS
    ========================================================================== */
+@media (max-width: 720px) {
+  .site-header-inner {
+    padding: 12px 14px;
+  }
+
+  .badge-link-left,
+  .badge-link-featured {
+    position: static;
+    transform: none;
+    margin: 0 4px 10px 4px;
+  }
+
+  .badge-link-left:hover,
+  .badge-link-featured:hover {
+    transform: scale(1.05);
+  }
+}
+
 @media (max-width: 840px) {
   .portal-container {
     display: block;
@@ -588,24 +606,6 @@ strong {
 
   .win95-body {
     padding: 14px 16px;
-  }
-}
-
-@media (max-width: 720px) {
-  .site-header-inner {
-    padding: 12px 14px;
-  }
-
-  .badge-link-left,
-  .badge-link-featured {
-    position: static;
-    transform: none;
-    margin: 0 4px 10px 4px;
-  }
-
-  .badge-link-left:hover,
-  .badge-link-featured:hover {
-    transform: scale(1.05);
   }
 }
 
@@ -668,23 +668,26 @@ strong {
   }
 
   table {
-    display: block;
+    display: table;
     width: 100%;
     max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    white-space: nowrap;
-    overflow-wrap: normal;
-    word-wrap: normal;
+    table-layout: fixed;
+    border-spacing: 1px;
+    overflow-x: visible;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
     word-break: normal;
-    font-size: 12px;
+    font-size: 11px;
+    line-height: 1.35;
   }
 
   th,
   td {
-    white-space: nowrap;
-    overflow-wrap: normal;
-    word-wrap: normal;
+    padding: 5px 6px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
     word-break: normal;
   }
 
