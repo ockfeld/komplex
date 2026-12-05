@@ -24,3 +24,13 @@ All future and additional entries in this series will be published under the [`k
     ├── MS-Gothic.woff2        # Self-hosted MS Gothic fallback web font
     ├── metroid.png            # Linked blinking footer badge linking to komp.system
     └── ...                    # Retro badges, hazard dividers, and background tiles
+```
+
+## Related Links
+
+- [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
+- [komp.system Live](https://ockfeld.github.io/komp.system/)
+- [The Ockfeld Method](https://ockfeld.blogspot.com/)
+- [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
+- [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
+- [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
