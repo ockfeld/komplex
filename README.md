@@ -12,23 +12,15 @@ All future and additional entries in this series will be published under the [`k
 
 - **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
 - **PRIVATE COLLECTION:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
-- **Typography:** Self-hosted `MS-Gothic.woff2` (`assets/MS-Gothic.woff2`) with preloading and `font-display: block` for consistent 1996–1999 web archive rendering across platforms.
+- **Typography:** OS-first `MS Gothic` (`"MS Gothic"`, `"ＭＳ ゴシック"`) with `OckfeldMSGothic` (`assets/MS-Gothic.woff2`) fallback and preloading for consistent 1996–1999 web archive rendering across platforms.
 
 ## Project Structure
 
 ```text
-├── index.html                 # 1998 web edition portal and full essay archive
+├── index.html                 # 1998 web edition portal, full essay archive, and linked footer badge
 └── assets/
-    ├── style90s.css           # Win95 / CRT terminal layout and @font-face rules
-    ├── retro90s.js            # Interactive hit counter, webring, and tile logic
-    ├── MS-Gothic.woff2        # Self-hosted MS Gothic web font
+    ├── style90s.css           # Win95 / CRT terminal layout, @font-face rules, and blinking footer badge link
+    ├── retro90s.js            # Interactive webring and background tile logic
+    ├── MS-Gothic.woff2        # Self-hosted MS Gothic fallback web font
+    ├── metroid.png            # Linked blinking footer badge linking to komp.system
     └── ...                    # Retro badges, hazard dividers, and background tiles
-```
-
-## Related Links
-
-- [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
-- [The Ockfeld Method](https://ockfeld.blogspot.com/)
-- [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
-- [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
-- [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
