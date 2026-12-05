@@ -537,13 +537,28 @@ strong {
   color: #333333;
 }
 
-.footer-badge {
+.footer-badge-link {
   flex-shrink: 0;
+  display: inline-block;
+  line-height: 0;
+  border: 1px inset #808080;
+  box-shadow: 2px 2px 0px #000000;
+  transition: transform 0.1s steps(2);
+}
+
+.footer-badge-link:hover {
+  transform: scale(1.06);
+}
+
+.footer-badge-link:active {
+  transform: translateY(1px) translateX(1px);
+}
+
+.footer-badge {
   display: block;
   width: 48px;
   height: 48px;
   object-fit: contain;
-  border: 1px inset #808080;
 }
 
 .site-footer a {
