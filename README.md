@@ -10,8 +10,8 @@ All future and additional entries in this series will be published under the [`k
 
 ## Overview
 
-- **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-- **PRIVATE COLLECTION:** [github.com/ockfeld/komp.system](https://github.com/ockfeld/komp.system)
+- **PUBLIC COLLECTION:** [https://ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
+- **PRIVATE COLLECTION:** [https://ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
 - **Typography:** OS-first `MS Gothic` (`"MS Gothic"`, `"ＭＳ ゴシック"`) with `OckfeldMSGothic` (`assets/MS-Gothic.woff2`) fallback and preloading for consistent 1996–1999 web archive rendering across platforms.
 
 ## Project Structure
