@@ -466,20 +466,15 @@ pre code {
 }
 
 pre.ascii-flowchart {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
   text-align: center;
 }
 
 pre.ascii-flowchart code {
-  display: inline-block;
+  display: block;
   text-align: center;
-}
-
-p.ascii-caption {
-  text-align: center;
-  margin-top: -8px;
-  margin-bottom: 14px;
-  color: #00ff66;
-  font-size: 13px;
 }
 
 /* Classic 90s Beveled Data Tables */
