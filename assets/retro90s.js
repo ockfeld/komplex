@@ -9,7 +9,7 @@
     { file: "assets/tile_nibble.png", bg: "#181a1c", label: "CP866 Nibble Chart", size: "192px 192px" },
     { file: "assets/background.gif", bg: "#140436", label: "Violet Static Tile", size: "auto" },
     { file: "assets/greenpap29.png", bg: "#0c1f14", label: "Green Paper Tile", size: "auto" },
-    { file: "assets/illus150.png", bg: "#101420", label: "Illustration Tile 150", size: "150px 150px" }
+    { file: "assets/illus150.png", bg: "#101420", label: "Illustration Tile 150x97", size: "150px 97px" }
   ];
 
   function applyRandomTile(excludeFile) {
