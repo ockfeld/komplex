@@ -473,7 +473,7 @@ pre.ascii-flowchart {
 }
 
 pre.ascii-flowchart code {
-  display: block;
+  display: inline-block;
   text-align: center;
 }
 
