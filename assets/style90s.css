@@ -56,6 +56,16 @@ body[data-active-tile="assets/tile_nibble.png"] {
   background-size: 192px 192px;
 }
 
+body[data-active-tile="assets/greenpap29.png"] {
+  background-color: #0c1f14;
+  background-size: auto;
+}
+
+body[data-active-tile="assets/illus150.png"] {
+  background-color: #101420;
+  background-size: 150px 150px;
+}
+
 /* Classic 90s Top Marquee Banner */
 .marquee-bar {
   max-width: 94vw;
