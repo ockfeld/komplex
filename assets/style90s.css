@@ -61,11 +61,6 @@ body[data-active-tile="assets/greenpap29.png"] {
   background-size: auto;
 }
 
-body[data-active-tile="assets/illus150.png"] {
-  background-color: #101420;
-  background-size: 150px 97px;
-}
-
 /* Classic 90s Top Marquee Banner */
 .marquee-bar {
   max-width: 94vw;
