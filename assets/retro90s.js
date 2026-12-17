@@ -46,16 +46,70 @@
       }
     }
 
-    // Webring 'Random' link handler (preserves existing behavior if not already bound)
+    // Webring Prev / Random / Next handler
+    var posts = Array.prototype.slice.call(document.querySelectorAll(".post-entry"));
+    var prevLink = document.getElementById("webring-prev");
     var randomLink = document.getElementById("webring-random");
+    var nextLink = document.getElementById("webring-next");
+    var currentPostIndex = 0;
+
+    function goToPost(index) {
+      if (posts.length === 0) return;
+      currentPostIndex = (index + posts.length) % posts.length;
+      var target = posts[currentPostIndex];
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (target.id && history.replaceState) {
+        history.replaceState(null, "", "#" + target.id);
+      }
+    }
+
+    var dirLinks = document.querySelectorAll('.directory-list a[href^="#post-"]');
+    for (var j = 0; j < dirLinks.length; j++) {
+      dirLinks[j].addEventListener("click", function () {
+        var targetId = this.getAttribute("href").slice(1);
+        var idx = posts.findIndex(function (p) { return p.id === targetId; });
+        if (idx !== -1) currentPostIndex = idx;
+      });
+    }
+
+    if ("IntersectionObserver" in window && posts.length > 0) {
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var idx = posts.indexOf(entry.target);
+              if (idx !== -1) currentPostIndex = idx;
+            }
+          });
+        },
+        { rootMargin: "-20% 0px -60% 0px" }
+      );
+      posts.forEach(function (p) { observer.observe(p); });
+    }
+
+    if (prevLink) {
+      prevLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        goToPost(currentPostIndex - 1);
+      });
+    }
+
+    if (nextLink) {
+      nextLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        goToPost(currentPostIndex + 1);
+      });
+    }
+
     if (randomLink) {
       randomLink.addEventListener("click", function (e) {
         e.preventDefault();
-        var posts = document.querySelectorAll(".post-entry");
-        if (posts.length > 0) {
-          var target = posts[Math.floor(Math.random() * posts.length)];
-          target.scrollIntoView({ behavior: "smooth" });
+        if (posts.length <= 1) return;
+        var randIdx = currentPostIndex;
+        while (randIdx === currentPostIndex) {
+          randIdx = Math.floor(Math.random() * posts.length);
         }
+        goToPost(randIdx);
       });
     }
   });
