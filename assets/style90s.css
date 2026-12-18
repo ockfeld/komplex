@@ -36,7 +36,7 @@ body {
   max-width: 100%;
   overflow-x: clip;
   background-color: #000c24;
-  background-image: url("assets/tile_bg.gif");
+  background-image: none;
   background-repeat: repeat;
   background-position: top left;
   background-attachment: scroll;
