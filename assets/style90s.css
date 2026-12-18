@@ -28,6 +28,14 @@ html {
   scroll-behavior: smooth;
   max-width: 100%;
   overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+pre::-webkit-scrollbar {
+  display: none;
 }
 
 body {
@@ -35,6 +43,8 @@ body {
   padding: 12px;
   max-width: 100%;
   overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   background-color: #000c24;
   background-image: none;
   background-repeat: repeat;
@@ -443,6 +453,8 @@ pre {
   padding: 12px 14px;
   max-width: 100%;
   overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
   margin: 16px 0;
   font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
