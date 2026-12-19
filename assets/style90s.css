@@ -297,7 +297,7 @@ aside.sidebar-column {
   background-color: #051805;
   border: 2px inset #404040;
   padding: 3px 10px;
-  font-size: 18px;
+  font-size: 14px;
   font-weight: normal;
   letter-spacing: 3px;
   color: #33ff33;
@@ -361,7 +361,7 @@ aside.sidebar-column {
   font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
-  font-size: 23px;
+  font-size: 14px;
   color: #ffff00;
   border-bottom: 2px groove #4477aa;
   padding-bottom: 6px;
@@ -373,7 +373,7 @@ aside.sidebar-column {
   font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
-  font-size: 16.5px;
+  font-size: 14px;
   color: #00ffcc;
   background-color: #102240;
   border-left: 4px solid #ffff00;
@@ -385,7 +385,7 @@ aside.sidebar-column {
   font-family: "MS Gothic", "ＭＳ ゴシック", "OckfeldMSGothic";
   font-synthesis: none;
   font-weight: normal;
-  font-size: 15px;
+  font-size: 14px;
   color: #ff99cc;
   margin: 16px 0 6px 0;
 }
