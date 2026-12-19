@@ -38,4 +38,4 @@ All future and additional entries in this series will be published under the [`k
 
 ## License
 
-© 2026 Också Stewart (ockfeld). All rights reserved.
+© 2026 Också Stewart (`ockfeld`). All rights reserved.
