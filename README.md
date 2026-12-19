@@ -29,10 +29,10 @@ All future and additional entries in this series will be published under the [`k
 
 ## Related Links
 
-- [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
-- [The Ockfeld Method](https://ockfeld.blogspot.com/)
-- [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
-- [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
+- [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system/)
+- [THE OCKFELD METHOD](https://ockfeld.github.io/method/)
+- [oförmöget komplex](https://ockfeld.github.io/komplex/)
+- [ömma stjärna, min älskade](https://ockfeld.github.io/omma/)
 - [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
 
 
