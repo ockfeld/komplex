@@ -5,7 +5,6 @@
   var TILE_POOL = [
     { file: "assets/tile_dither.gif", bg: "#081020", label: "8-Bit Dithered Matrix", size: "auto" },
     { file: "assets/tile_nscripter.gif", bg: "#141e22", label: "NScripter Scanlines", size: "auto" },
-    { file: "assets/tile_nibble.gif", bg: "#181a1c", label: "CP866 Nibble Chart", size: "192px 192px" },
     { file: "assets/background.gif", bg: "#140436", label: "Violet Static Tile", size: "auto" },
     { file: "assets/paper29.png", bg: "#0c1f14", label: "Paper 29 Tile", size: "auto" }
   ];

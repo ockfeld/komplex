@@ -61,11 +61,6 @@ body {
   line-height: 1.65;
 }
 
-body[data-active-tile="assets/tile_nibble.gif"] {
-  background-color: #181a1c;
-  background-size: 192px 192px;
-}
-
 body[data-active-tile="assets/paper29.png"] {
   background-color: #0c1f14;
   background-size: auto;
