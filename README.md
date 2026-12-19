@@ -8,12 +8,6 @@ A fully English collection of *oförmöget komplex*, built and assembled as a st
 
 All future and additional entries in this series will be published under the [`komp.system`](https://github.com/ockfeld/komp.system) repository going forward.
 
-## Overview
-
-- **PUBLIC COLLECTION:** [https://ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-- **PRIVATE COLLECTION:** [https://ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
-- **Typography:** OS-first `MS Gothic` (`"MS Gothic"`, `"ＭＳ ゴシック"`) with `OckfeldMSGothic` (`assets/MS-Gothic.woff2`) fallback and preloading for consistent 1996–1999 web archive rendering across platforms.
-
 ## Project Structure
 
 ```text
@@ -26,6 +20,13 @@ All future and additional entries in this series will be published under the [`k
     └── ...                    # Retro badges, hazard dividers, and background tiles
 ```
 
+## Overview
+
+- **PUBLIC COLLECTION:** [https://ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
+- **PRIVATE COLLECTION:** [https://ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
+- **Typography:** OS-first `MS Gothic` (`"MS Gothic"`, `"ＭＳ ゴシック"`) with `OckfeldMSGothic` (`assets/MS-Gothic.woff2`) fallback and preloading for consistent 1996–1999 web archive rendering across platforms.
+
+
 ## Related Links
 
 - [KOMP.SYSTEM REPO](https://github.com/ockfeld/komp.system)
@@ -34,3 +35,8 @@ All future and additional entries in this series will be published under the [`k
 - [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
 - [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
 - [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+
+
+## License
+
+© 2026 Också Stewart (`ockfeld`). All rights reserved.
