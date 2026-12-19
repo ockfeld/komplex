@@ -34,3 +34,8 @@ All future and additional entries in this series will be published under the [`k
 - [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
 - [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
 - [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+
+
+## License
+
+© 2026 The Ockfeld Method. All rights reserved.
