@@ -61,7 +61,7 @@ body {
   line-height: 1.65;
 }
 
-body[data-active-tile="assets/tile_nibble.png"] {
+body[data-active-tile="assets/tile_nibble.gif"] {
   background-color: #181a1c;
   background-size: 192px 192px;
 }
