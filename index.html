@@ -67,16 +67,25 @@
             <span class="win95-btn">×</span>
           </div>
         </div>
-        <div class="directory-box">
-          <ul class="directory-list">
-            <li><a href="#post-1">[01] The Architecture of Somatic Defiance</a><span class="dir-date">Posted: 2026-10-07</span></li>
-<li><a href="#post-2">[02] Geographic & Intellectual Isolation</a><span class="dir-date">Posted: 2026-10-07</span></li>
-<li><a href="#post-3">[03] Shadow Play & Provincialism</a><span class="dir-date">Posted: 2026-10-07</span></li>
-<li><a href="#post-4">[04] Raw Substance</a><span class="dir-date">Posted: 2026-10-01</span></li>
-<li><a href="#post-5">[05] The Architecture of Light & Shadow</a><span class="dir-date">Posted: 2026-09-08</span></li>
-<li><a href="#post-6">[06] The Return</a><span class="dir-date">Posted: 2026-09-04</span></li>
-<li><a href="#post-7">[07] Sludge Pusher</a><span class="dir-date">Posted: 2026-08-28</span></li>
-          </ul>
+        <div class="win95-body-rail">
+          <div class="directory-box">
+            <ul class="directory-list">
+              <li><a href="#post-1">[01] The Architecture of Somatic Defiance</a><span class="dir-date">Posted: 2026-10-07</span></li>
+              <li><a href="#post-2">[02] Geographic & Intellectual Isolation</a><span class="dir-date">Posted: 2026-10-07</span></li>
+              <li><a href="#post-3">[03] Shadow Play & Provincialism</a><span class="dir-date">Posted: 2026-10-07</span></li>
+              <li><a href="#post-4">[04] Raw Substance</a><span class="dir-date">Posted: 2026-10-01</span></li>
+              <li><a href="#post-5">[05] The Architecture of Light & Shadow</a><span class="dir-date">Posted: 2026-09-08</span></li>
+              <li><a href="#post-6">[06] The Return</a><span class="dir-date">Posted: 2026-09-04</span></li>
+              <li><a href="#post-7">[07] Sludge Pusher</a><span class="dir-date">Posted: 2026-08-28</span></li>
+            </ul>
+          </div>
+          <div class="directory-rail" aria-hidden="true">
+            <div class="directory-rail-btn"></div>
+            <div class="directory-rail-track">
+              <div class="directory-rail-thumb"></div>
+            </div>
+            <div class="directory-rail-btn"></div>
+          </div>
         </div>
       </div>
     </aside>
@@ -384,5 +393,27 @@
   </footer>
 
   <script src="assets/retro90s.js"></script>
+  <script>
+  (function () {
+    var box = document.querySelector(".directory-box");
+    var track = document.querySelector(".directory-rail-track");
+    var thumb = document.querySelector(".directory-rail-thumb");
+    if (!box || !track || !thumb) return;
+    function syncThumb() {
+      var maxScroll = box.scrollHeight - box.clientHeight;
+      if (maxScroll <= 0) {
+        thumb.style.top = "0px";
+        return;
+      }
+      var trackH = track.clientHeight;
+      var thumbH = thumb.offsetHeight;
+      var maxTop = Math.max(0, trackH - thumbH);
+      thumb.style.top = Math.round((box.scrollTop / maxScroll) * maxTop) + "px";
+    }
+    box.addEventListener("scroll", syncThumb, { passive: true });
+    window.addEventListener("resize", syncThumb);
+    syncThumb();
+  })();
+  </script>
 </body>
 </html>
