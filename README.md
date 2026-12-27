@@ -6,7 +6,7 @@ A fully English collection of *oförmöget komplex*, built and assembled as a st
 
 **This segment of *oförmöget komplex* is complete.**
 
-All future and additional entries in this series will be published under the [`komp.system`](https://github.com/ockfeld/komp.system) repository going forward.
+
 
 ## Project Structure
 
