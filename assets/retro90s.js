@@ -110,5 +110,24 @@
         goToPost(randIdx);
       });
     }
+
+    // Number keys 1–9 jump directly to the corresponding entry
+    document.addEventListener("keydown", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+      var target = e.target;
+      var tag = target && target.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (target && target.isContentEditable)) {
+        return;
+      }
+
+      if (/^[1-9]$/.test(e.key)) {
+        var entryIndex = parseInt(e.key, 10) - 1;
+        if (entryIndex >= 0 && entryIndex < posts.length) {
+          e.preventDefault();
+          goToPost(entryIndex);
+        }
+      }
+    });
   });
 })();
